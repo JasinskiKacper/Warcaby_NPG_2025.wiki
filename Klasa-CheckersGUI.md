@@ -2,6 +2,7 @@ Główna klasa zarządzająca logiką gry oraz interfejsem graficznym.
 
 **Atrybuty:**
 -root (tk.Tk): główne okno aplikacji.
+
 -canvas (tk.Canvas): obszar do rysowania planszy i pionków.
 -board (list[list[Piece or None]]): 8x8 lista reprezentująca planszę. Każde pole może zawierać Piece lub None.
 -turn (str): kolor aktualnego gracza ('w' lub 'b').
